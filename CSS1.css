@@ -1,0 +1,48 @@
+div {
+        color: rgb(0, 0, 0) ;
+        width: 80%;
+        margin: 20px;
+        border:15px dotted rgba(136, 36, 172, 0.685) ;
+        padding: 30px;
+    }
+h1{
+    opacity: 1;
+    background:rgba(175, 36, 206, 0.7);
+}
+
+.blue-style{
+    font-family: arial;
+    font-weight: bold;
+}
+#blue{
+    color: rgb(1, 1, 11);
+    font-style: italic;
+}
+body{
+    background: url("image4.jpg") no-repeat fixed  ;
+    background-size: cover;
+}
+#1-div{
+        width: 80%;
+        margin: 30px;
+        border:20px dotted rgba(136, 36, 172, 0.685) ;
+        padding: 30px;
+        
+}
+P{
+    text-align: justify;
+    direction: ltr;
+    text-transform: capitalize;
+    text-indent: 50px;
+    letter-spacing: 0px;
+    line-height: 5;
+    word-spacing: 40p;
+    text-shadow: 2px 2px 5px white;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 30px;
+}
+img{
+    height: 300px;
+    vertical-align: middle;
+}
